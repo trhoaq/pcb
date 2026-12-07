@@ -1,0 +1,20 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: H-brigde.PcbDoc   11/9/2026  1:06:43 AM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : H-brigde.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.305mm (12mil)                                           Round             57        PTH        0.00mm (0.00inch)
+T2      0.864mm (34mil)                                           Round             4         PTH        0.00mm (0.00inch)
+T3      1mm (39mil)                                               Round             2         PTH        0.00mm (0.00inch)
+T4      1.1mm (43mil)                                             Round             10        PTH        0.00mm (0.00inch)
+T5      1.4mm (55mil)                                             Round             2         PTH        0.00mm (0.00inch)
+T6      1.7mm (67mil)                                             Round             2         PTH        0.00mm (0.00inch)
+T7      3mm (118mil)                                              Round             2         PTH        0.00mm (0.00inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              79
+
+Total Processing Time (hh:mm:ss) : 00:00:00

@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [DC_driver.PrjPcb]
+   Generated File[H-brigde.TXT]
+   Generated File[H-brigde.LDP]
+   Generated File[H-brigde.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 1:06:43 AM On 11/9/2026
